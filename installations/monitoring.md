@@ -1,4 +1,3 @@
-Yes. For **your Bank-project Kubernetes cluster**, I recommend this flow:
 
 **Prometheus → metrics**
 **Grafana → dashboards**

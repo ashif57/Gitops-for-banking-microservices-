@@ -1,4 +1,3 @@
-Yes 👍 For **your current Bank-project Kubernetes setup**, I will give you the **complete Argo CD end-to-end flow from installation → GitHub repo → manifests → Argo CD application → sync → automatic deployment**.
 
 I will assume your current app has:
 

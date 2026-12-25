@@ -1,4 +1,4 @@
-Yes 👍 I understand what you want:
+
 
 **Kubernetes MCP Server → install inside your Kubernetes cluster → connect it to Kiro → use Kiro AI to inspect/manage your Kubernetes cluster.**
 

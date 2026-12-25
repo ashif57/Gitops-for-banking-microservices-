@@ -1,4 +1,3 @@
-Yes 👍 For your setup, I recommend **Velero with Helm + AWS S3 + EKS Pod Identity**.
 
 I will give you the **complete end-to-end flow** for your EKS cluster:
 

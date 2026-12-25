@@ -1,0 +1,22 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: banking-platform
+  namespace: argocd # where our argo cd operator is insta lled
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/ashif57/Gitops-for-banking-microservices-.git
+    targetRevision: main
+    path: k8
+    directory:
+      include: '{configs_secrets.yml,ingress.yml,keda.yml}'
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: default #where our apps live
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    syncOptions:
+      - CreateNamespace=true

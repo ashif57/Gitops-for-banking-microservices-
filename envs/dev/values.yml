@@ -1,0 +1,9 @@
+﻿nodebackend:
+  image:
+    repository: ashif579/bank_nodebackend
+    tag: "77dad2d"
+
+pythonbackend:
+  image:
+    repository: ashif579/bank_pythonbackend
+    tag: "77dad2d"

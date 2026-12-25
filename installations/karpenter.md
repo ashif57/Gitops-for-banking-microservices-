@@ -1,6 +1,3 @@
-Yes 👍 **you are right. Helm installation is better for Karpenter**—especially for your learning/project setup.
-
-My previous answer was too AWS-heavy. Let me simplify it.
 
 **Karpenter installation should be:**
 
